@@ -62,3 +62,5 @@ console.log(numbers);
 numbers.traverseArray((element) => console.log(element));
 
 ```
+
+[reference to a repository file](https://github.com/piratechu/Typescript_Study/blob/main/DS_Array.ts)
