@@ -1,5 +1,5 @@
 定義一個 Array Class，並實現新增、插入、刪除、查詢、遍歷
-`
+```typescript
 class NumberArray {
     private array: number[];
     constructor() {
@@ -41,4 +41,24 @@ class NumberArray {
         }
     }
 }
-`
+```
+
+* 使用方式
+
+```typescript
+const numbers = new NumberArray();
+
+numbers.addElement(5);
+numbers.addElement(10);
+numbers.addElement(20);
+console.log(numbers);
+
+numbers.insertElement(30,1);
+console.log(numbers);
+
+numbers.deleteElement(2);
+console.log(numbers);
+
+numbers.traverseArray((element) => console.log(element));
+
+```
