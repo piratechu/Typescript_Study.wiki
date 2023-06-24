@@ -57,3 +57,4 @@ console.log(queue.size());
 console.log(queue.isEmpty());
 
 ```
+[reference to a repository file](https://github.com/piratechu/Typescript_Study/blob/main/DS_Queue.ts)
